@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Princess! 🎀</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: #fff5fa;
+    color: #80536d;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    background:
+      radial-gradient(circle at 15% 20%, #ffe0ef 0 8%, transparent 9%),
+      radial-gradient(circle at 85% 80%, #f8d8ee 0 10%, transparent 11%),
+      linear-gradient(135deg, #fff0f7, #ffe4f0, #fff8fc);
+    position: relative;
+}
+
+.tag {
+    background: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #d77eaa;
+    box-shadow: 0 5px 20px #eeb6d333;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(42px, 8vw, 75px);
+    color: #d77eaa;
+    margin: 25px 0 10px;
+    text-shadow: 3px 4px 0 white;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 500px;
+    line-height: 1.8;
+}
+
+.hero-heart {
+    font-size: 75px;
+    margin: 15px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #e99bc0;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 6px 15px #e99bc055;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #d77eaa;
+}
+
+section {
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(30px, 5vw, 42px);
+    color: #d77eaa;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    color: #a47b91;
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 22px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #d99cba22;
+    transform: rotate(-1deg);
+    transition: .3s;
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(0);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #ffe4f0;
+}
+
+.photo-card p {
+    font-family: 'Pacifico', cursive;
+    margin-top: 12px;
+    color: #c979a1;
+    font-size: 17px;
+}
+
+.letter-section {
+    background: #ffeaf3;
+}
+
+.letter {
+    max-width: 650px;
+    margin: auto;
+    background: #fffafd;
+    padding: 35px;
+    border-radius: 25px;
+    line-height: 2;
+    box-shadow: 0 10px 30px #d99cba22;
+    text-align: left;
+}
+
+.letter h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 25px;
+    color: #d77eaa;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.surprise {
+    background: linear-gradient(135deg, #fff5fa, #ffe4f0);
+}
+
+#secret {
+    display: none;
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 25px;
+    line-height: 2;
+    animation: appear .6s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: scale(.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+footer {
+    background: #f7d7e8;
+    text-align: center;
+    padding: 28px;
+    font-size: 14px;
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    pointer-events: none;
+    animation: rise 7s linear forwards;
+    z-index: 10;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 500px) {
+    .letter { padding: 23px; }
+    .photo-card img { height: 230px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<header class="hero">
+    <div class="tag">A LITTLE WEBSITE MADE WITH LOVE ♡</div>
+
+    <div class="hero-heart">🎀</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <p>
+        To the prettiest soul, my favourite human
+        and my forever partner in chaos.
+        Today is ALL about you! 💗
+    </p>
+
+    <a href="#memories" class="btn">
+        Enter your little world ♡
+    </a>
+</header>
+
+<!-- PHOTO GALLERY -->
+<section id="memories">
+    <h2 class="section-title">Our Little Memories 📸</h2>
+    <p class="subtitle">
+        A collection of moments I never want to forget.
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="images/photo1.jpg" alt="Our memory 1">
+            <p>My favourite person ♡</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo2.jpg" alt="Our memory 2">
+            <p>Partners in crime 🎀</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo3.jpg" alt="Our memory 3">
+            <p>That unforgettable day</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo4.jpg" alt="Our memory 4">
+            <p>Too many silly moments</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo5.jpg" alt="Our memory 5">
+            <p>Forever my favourite</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo6.jpg" alt="Our memory 6">
+            <p>More memories to come ✨</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LETTER -->
+<section class="letter-section">
+    <h2 class="section-title">A Little Letter For You 💌</h2>
+
+    <div class="letter">
+        <h3>Dear Birthday Girl,</h3>
+
+        <p>
+            Happy Birthday to the person who makes ordinary
+            days feel special!
+            <br><br>
+
+            I hope this new chapter brings you endless happiness,
+            beautiful opportunities, lots of laughter and all
+            the little things your heart wishes for.
+            <br><br>
+
+            Thank you for being YOU. For all the random talks,
+            the laughter, the memories and the countless
+            moments that make our friendship special.
+            <br><br>
+
+            Never forget how loved and appreciated you are.
+            Keep shining, keep dreaming and never stop being
+            your wonderful self.
+            <br><br>
+
+            Here's to many more memories together!
+            <br><br>
+
+            With lots of love,
+            <br>
+            Your favourite human ♡
+        </p>
+    </div>
+</section>
+
+<!-- SURPRISE -->
+<section class="surprise">
+    <h2 class="section-title">One Last Surprise! 🎁</h2>
+
+    <p class="subtitle">
+        There's something waiting just for you...
+    </p>
+
+    <button class="btn" onclick="revealSurprise()">
+        Open your surprise 💗
+    </button>
+
+    <div id="secret">
+        <div style="font-size:55px">💐🧸💗</div>
+
+        <h2 style="font-family:Pacifico;color:#d77eaa">
+            You deserve the world!
+        </h2>
+
+        <p>
+            May your days be as sweet as cupcakes,
+            your dreams as big as the universe,
+            and your happiness as endless as the stars.
+
+            Never change, birthday girl!
+            <br><br>
+            LOVE YOUUU! 🎀
+        </p>
+    </div>
+</section>
+
+<footer>
+    Made with endless love & a little bit of madness ♡
+    <br>
+    Happy Birthday, Princess! 🎂
+</footer>
+
+<script>
+function revealSurprise() {
+    const secret = document.getElementById("secret");
+
+    secret.style.display = "block";
+
+    secret.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    for(let i = 0; i < 20; i++) {
+        createHeart();
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating";
+
+    const emojis = ["💗", "🎀", "✨", "💕", "🌸"];
+
+    heart.innerText =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}
+
+// Floating decorations
+setInterval(createHeart, 1200);
+</script>
+
+</body>
+</html>
